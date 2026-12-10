@@ -1,0 +1,11 @@
+COMMAND                              FILTER
+-------------------------------------------------------
+ping -c 4 google.com                 icmp
+ping -c 1 192.168.1.1                arp
+nslookup google.com                  dns
+curl -I http://www.youtube.com       tcp.port == 80
+curl -I https://www.youtube.com      tcp.port == 443
+
+
+click on the bars in the left bottom box 
+it will highlight header values and their codes in hex
