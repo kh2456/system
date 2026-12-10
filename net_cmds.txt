@@ -1,0 +1,16 @@
+ping -c 4 google.com
+ping 8.8.8.8
+traceroute google.com
+nslookup google.com
+nslookup example.com
+netstat -tuln
+arp -a
+ifconfig
+route -n
+dig google.com
+ip route
+rarp server1
+hostname
+nmap harsh-IdeaPad-Slim-5-16IRL8
+whois google.com
+sudo lsof -i

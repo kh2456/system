@@ -1,0 +1,45 @@
+### server
+
+sudo apt update
+sudo apt install vsftpd -y
+
+sudo gedit /etc/vsftpd.conf
+
+Type these lines (remove the # if they are commented out), then save:
+write_enable=YES
+anonymous_enable=NO
+local_enable=YES
+
+sudo systemctl restart vsftpd
+sudo systemctl enable vsftpd
+sudo systemctl status vsftpd
+
+
+sudo ufw allow 21/tcp
+sudo ufw reload
+
+ifconfig #for ip
+
+### ftp 
+
+sudo apt install ftp
+ftp 192.168.1.41
+
+Enter your username and password
+
+#commands to try
+
+ftp> pwd
+ftp> ls
+ftp> put hello.txt
+ftp> mkdir demo
+ftp> rename hello.txt hi.txt
+ftp> get hi.txt
+ftp> delete hi.txt
+ftp> rmdir demo
+ftp> bye
+
+cd ~/Videos
+ftp 192.168.1.41
+ftp> binary
+ftp> put lecture.mp4

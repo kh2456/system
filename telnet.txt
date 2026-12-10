@@ -1,0 +1,40 @@
+#### server ####
+
+sudo apt update
+sudo apt install telnetd -y
+
+sudo gedit /etc/inetd.conf  (if gedit not there "sudo apt install gedit")
+
+Remove the # from the start of this below line or write it at the bottom of the doc
+
+telnet stream tcp nowait root /usr/sbin/tcpd /usr/sbin/telnetd
+
+save and exit the doc
+
+sudo systemctl restart inetutils-inetd
+sudo systemctl enable inetutils-inetd
+sudo systemctl status inetutils-inetd
+
+### optional as i dont think ufw will be installed
+sudo ufw allow 23/tcp
+sudo ufw reload
+
+
+use ifconfig to see servers ip 
+
+#### client ####
+
+sudo apt install telnet
+telnet 192.168.1.41 (whatever ip)
+
+
+### commands to try 
+touch notes.txt or echo "hello" > notes.txt
+mkdir myfolder
+cat notes.txt
+cp notes.txt backup.txt
+mv notes.txt myfolder/ or mv notes.txt new.txt
+rm backup.txt
+rm -r myfolder
+
+

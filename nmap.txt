@@ -1,0 +1,40 @@
+sudo apt-get install nmap
+nmap www.geeksforgeeks.org
+nmap 172.217.27.174
+nmap -v www.geeksforgeeks.org
+nmap 103.76.228.244 157.240.198.35 172.217.27.174
+nmap 103.76.228.*
+nmap 192.168.29.1-20
+sudo nmap -sA 103.76.228.244
+sudo nmap -sL 103.76.228.244
+nmap -iL input.txt
+nmap -h
+nmap -sS <domain>
+nmap -sS <domain> -oG <file-path>
+nmap -sU <domain>
+nmap -sn <domain>
+nmap -p 80,443,21 <domain>
+nmap -p 1-80 <domain>
+nmap -A <domain>
+nmap --trace out <domain>
+nmap -O <domain>
+
+
+QUICK REFERENCE
+===============
+-v             Verbose output
+*              Wildcard, scans a whole subnet
+1-20           Range of IPs (192.168.29.1-20)
+-sA            ACK scan, to detect a firewall
+-sL            List scan, only does DNS lookups
+-n / -R        Never resolve DNS / always resolve DNS
+-iL <file>     Read targets from a file
+-h             Help
+-sS            TCP SYN (stealth) scan
+-oG <file>     Save output in grepable format
+-sU            UDP scan
+-sn            Ping scan, only checks if hosts are up
+-p <ports>     Specific ports (80,443,21) or a range (1-80)
+-A             Aggressive scan: OS detection, version detection, scripts, traceroute
+-O             OS detection (a guess, not confirmed)
+--trace out    Written this way in the article; the working flag is --traceroute

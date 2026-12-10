@@ -1,0 +1,12 @@
+White/Orange
+Orange
+White/Green
+Blue
+White/Blue
+Green
+White/Brown
+Brown
+
+
+Snip wires evenly so about 0.5 inches (1.3 cm) protrudes from the jacket. 
+Insert into the Plug: Hold the RJ45 connector with the gold pins facing up and the plastic release clip facing away from you. 

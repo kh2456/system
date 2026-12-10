@@ -1,0 +1,13 @@
+for any deb package to install use 
+
+# Method 1
+
+sudo dpkg -i abcd.deb
+If dependencies are missing, run:
+sudo apt --fix-broken install
+
+# Method 2
+
+sudo apt install ./abcd.deb
+
+
